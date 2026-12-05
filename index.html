@@ -108,10 +108,19 @@ nav b{font-family:"Archivo Narrow";font-size:18px;margin-right:auto}nav a{text-d
   <div><h2>About me</h2>
     <p>I'm a video editor who cares about detail, rhythm and storytelling. I cut, colour grade, sound design and add motion graphics and 3D animation to long- and short-form content, bringing projects to life through seamless picture and sound.</p>
     <p>A background in video production means I understand footage from the set to the timeline, and I enjoy working with teams to deliver polished, engaging edits.</p>
-    <div class="facts"><div><span>Experience</span><b>10 years</b></div><div><span>Formats</span><b>Long &amp; short form</b></div><div><span>Based in</span><b>Bangkok</b></div></div>
+    <div class="facts"><div><span>Experience</span><b>10 years</b></div><div><span>Videos edited</span><b>500+</b></div><div><span>Formats</span><b>Long &amp; short form</b></div><div><span>Based in</span><b>Bangkok</b></div></div>
   </div>
   <div class="skills"><h3>Skills</h3>
     <div class="chips"><span>Video editing</span><span>Motion graphics</span><span>3D animation</span><span>Colour grading</span><span>Sound design</span><span>Short-form edits</span><span>Long-form edits</span><span>Videography</span><span>Video production</span><span>Graphic design</span></div>
+    <h3>Tools &amp; expertise</h3>
+    <div class="bars">
+      <div class="bar"><span>Premiere Pro <small>editing</small></span><b>90%</b><i style="--w:90%"></i></div>
+      <div class="bar"><span>Sony cameras &amp; gimbals</span><b>90%</b><i style="--w:90%"></i></div>
+      <div class="bar"><span>Lighting</span><b>80%</b><i style="--w:80%"></i></div>
+      <div class="bar"><span>DaVinci Resolve <small>colour grading</small></span><b>70%</b><i style="--w:70%"></i></div>
+      <div class="bar"><span>Sound design</span><b>65%</b><i style="--w:65%"></i></div>
+    </div>
+    <div class="chips" style="margin-top:14px"><span>After Effects · motion graphics</span><span>Latest AI tools</span></div>
     <h3>Strengths</h3>
     <div class="chips"><span>Critical thinking</span><span>Communication</span><span>Resilience</span><span>Teamwork</span></div>
   </div>
@@ -147,6 +156,11 @@ body.fsopen{overflow:hidden}.reel.fs::after,.reel:fullscreen::after{display:none
 .reel:not(.fs):not(:fullscreen) .fsx{display:none}
 .item{min-width:0}.item .reel{width:100%;display:block}.cap2{margin-top:10px;font-size:15px;font-weight:600;color:var(--ink);line-height:1.3}
 .em{display:inline-flex;align-items:center;gap:10px;justify-content:center}@media(max-width:420px){.em{font-size:16px}.cpy{padding:7px 10px;font-size:13px;min-height:32px}}.cpy{font:600 14px/1 -apple-system,Inter,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--gb);background:var(--g);color:var(--ink);cursor:pointer;min-height:36px}
+.bars{display:grid;gap:12px;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:15px}
+.bar small{color:var(--mut);font-size:13px}.bar b{font-weight:600}
+.bar i{grid-column:1/-1;height:6px;border-radius:99px;background:rgba(255,255,255,.1);position:relative;overflow:hidden}
+.bar i::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:inherit;background:linear-gradient(90deg,#ff9a55,#ff6a1a)}
 .shield{position:absolute;inset:0;z-index:2;cursor:pointer;background:transparent;border:0}
 .snd{position:absolute;z-index:3;right:12px;bottom:12px;min-height:36px;padding:0 14px;border-radius:999px;background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.5);color:#fff;font:600 13px/36px -apple-system,Inter,sans-serif;pointer-events:none}
 .lede{color:var(--mut);max-width:62ch;margin:-12px 0 24px;font-size:17px}
@@ -268,7 +282,7 @@ nav a:hover{color:var(--acc)}
 .facts div+div{border-left:1px solid var(--gb)!important}
 .facts span{display:block;font-size:13px;color:var(--mut);letter-spacing:.01em}
 .facts b{display:block;font-size:clamp(15px,1.6vw,19px);overflow-wrap:anywhere;font-weight:600;color:var(--ink);margin-top:2px;line-height:1.25}
-@media(max-width:480px){.facts{grid-template-columns:1fr}.facts div+div{border-left:0!important;border-top:1px solid var(--gb)!important}}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}.facts div+div{border-left:0!important}.facts div:nth-child(2n){border-left:1px solid var(--gb)!important}.facts div:nth-child(n+3){border-top:1px solid var(--gb)!important}
 </style>
 <script>
 window.thumbNext=function(i){const n=+(i.dataset.f||0)+1;i.dataset.f=n;const t=['maxresdefault','sddefault','hqdefault'][n-1];if(t)i.src='https://i.ytimg.com/vi/'+i.dataset.id+'/'+t+'.jpg?v=3';else i.remove()};
